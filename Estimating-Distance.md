@@ -12,7 +12,7 @@ Distance to from camera to cloud estimate.
 
 ## GEOS data:
 
-The optical depth data was adjusted and regridded following the method of [Bielinski et al 2020](https://www.mdpi.com/2072-4292/12/3/365), this is outline in script [distance estimator parallax](https://github.com/cemac/DCMEX/blob/main/manual/distance_estimator_parallax.py. Code provided my Declan Finney. For this workflow we extract area and times of interest from channel ABI-L2-CODC in the preprocessed data.
+The optical depth data was adjusted and regridded following the method of [Bielinski et al 2020](https://www.mdpi.com/2072-4292/12/3/365), this is outline in script [distance estimator parallax](https://github.com/cemac/DCMEX/blob/main/manual/distance_estimator_parallax.py). Code provided my Declan Finney. For this workflow we extract area and times of interest from channel ABI-L2-CODC in the preprocessed data.
 
 We extract the frames the cover the timeframe we have photos for and then filter out cirrus cloud by setting an optical depth-threshold of 3.6 as we are looking for cumulus cloud rather than cirrus cloud. This was taken from X (*i don't have a good reference for this*
 
