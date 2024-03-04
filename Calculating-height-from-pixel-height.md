@@ -5,21 +5,29 @@
  861.6 mm2
 
  Sensor height = 35.9 x 24 mm so 24mm high
+
  Image width x height: 6240 x 4160
- Camera parameters
+ 
+Camera parameters
    
-focal_length_mm = 50         # Focal Length in mm
-sensor_height_mm = 24        # Sensor height in mm
-sensor_width_mm = 35.9       # Sensor width in mm
-focal_length_mm = 50.0       # Focal length in mm
+focal_length_mm = 50          Focal Length in mm
+
+sensor_height_mm = 24         Sensor height in mm
+
+sensor_width_mm = 35.9        Sensor width in mm
+
+focal_length_mm = 50.0        Focal length in mm
 
 Height (mm) / height (pix) = (Distance to Object (mm) x Object height on sensor (px)) / Focal Length (mm)
 
 
  Object height on sensor =  (Sensor height (mm) × Object height (pixels))
                                       / Sensor height (pixels)
+
  Sensor height (px) = Sensor height (mm) / distance between pixels
+
  sensor_height_pixels = 24*10**-3 / 5.73*10**-6
+
  sensor_height_pixels = 4188
 
 
