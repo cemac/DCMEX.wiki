@@ -2,10 +2,32 @@ Manually we can just measure the pixel height of using a program like Gimp or In
 
 # Process
 
-1. Read in image
-2. Grey scale it
-3. Apply Gaussian Blur
-4. Use open CV edge dection
-5. Box cloud  
+## Read in image
 
-27, 1,1538
+![](https://github.com/cemac/DCMEX/blob/main/figures/cloud_example.png?raw=true)
+
+## Grey scale it
+
+![](https://github.com/cemac/DCMEX/blob/main/figures/cloud_example_grey.png?raw=true)
+
+## Apply Mask using whiteness threshold, and apply guassian blur
+
+![](https://github.com/cemac/DCMEX/blob/main/figures/cloud_example_grey_masked_blurred.png?raw=true)
+
+## Use open CV edge dection
+
+![](https://github.com/cemac/DCMEX/blob/main/figures/cloud_edge.png?raw=true)
+
+## Box cloud  
+
+![](https://github.com/cemac/DCMEX/blob/main/figures/cloud_box_example1.png?raw=true)
+
+<hr>
+
+# Examples
+
+![](https://github.com/cemac/DCMEX/blob/main/figures/cloud_contour3.png?raw=true)
+![](https://github.com/cemac/DCMEX/blob/main/figures/cloud_box_example3.png?raw=true)
+![](https://github.com/cemac/DCMEX/blob/main/figures/cloud_contour4.png?raw=true)
+![](https://github.com/cemac/DCMEX/blob/main/figures/cloud_box_example4.png?raw=true)
+
