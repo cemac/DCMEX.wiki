@@ -15,8 +15,12 @@ which call the following python functions in order:
    * outputs csv of pixels of boxes round clouds for each photo to  results/<date>/cloud_pixels_camera.csv, outputs boxed cloud image to images/cloud_top_heights/<date>/<camera>
 
 3. `calculate_heights.py` Takes in camera (int) and date (str: 'YYYY-MM-DD') arguments
-
+   * reads previous csv output and calculates height from pixel,distance,and camera info
+   * camera details such as pitch and yaw from csv file provided, camera details such as focal length currently in script
+   * outputs csv file to results/<date>/ with height information
 4. `image_pairs.py` Takes in camera (int) and date (str: 'YYYY-MM-DD') arguments
+   * takes the output csv file from previous script and uses pixel and height information to annotated cloud heights on cloud pictures and pairs with nearest time FOV image
+   * outputs images to images/image_pairs/<date>/camera/
 
 
 
