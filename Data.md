@@ -13,6 +13,7 @@
 
 # Camera data:
 
+* **Reference:** [https://essd.copernicus.org/preprints/essd-2023-303/](https://essd.copernicus.org/preprints/essd-2023-303/)
 * **storage location:** /home/users/hburns/GWS/DCMEX/users/hburns/DCMEX/automated/Data
 * **use:** dates, camera pitch and yaw recorded
 * **preprocessing:** adapted from excel sheet to include GPS coordinates taken from images
