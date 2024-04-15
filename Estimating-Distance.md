@@ -14,7 +14,7 @@ Distance to from camera to cloud estimate.
 
 The optical depth data was adjusted and regridded following the method of [Bielinski et al 2020](https://www.mdpi.com/2072-4292/12/3/365), this is outline in script [distance estimator parallax](https://github.com/cemac/DCMEX/blob/main/manual/distance_estimator_parallax.py). Code provided my Declan Finney. For this workflow we extract area and times of interest from channel ABI-L2-CODC in the preprocessed data.
 
-We extract the frames the cover the timeframe we have photos for and then filter out cirrus cloud by setting an optical depth-threshold of 3.6 as we are looking for cumulus cloud rather than cirrus cloud. This was taken from X (*i don't have a good reference for this*
+We extract the frames the cover the timeframe we have photos for . We then filter out thin cloud by setting an optical depth-threshold of 3.6, following the thin cloud threshold from ISCCP definitions. This primarily leaves cumulus congestus and deeper clouds.
 
 ## Camera Field of View and location of objects 
 
@@ -26,6 +26,7 @@ $$\text{Horizontal FOV} = 2 \times \tan ^{-1} \left(\frac{ \text{sensor width} }
 
 Now we have the adjusted optical depth data and FOV information, the distance is estimated by using the camera location and YAW (plus or minus 10 deg to define a circle segment area in lat lon space. The max distance (i.e. radius) used is taken to be distance that covers the mountain.  
 
+We are assuming that the highest cloud in our images has the deepest optical depth in the satellite product. This works better in some cases than others, but in general the distance is fairly similar to most cloud in images for which sensible height estimates can be derived. 
 We can now find the max optical depth within the camera FOV and calculate the distance using the Haversine formula to calculate the distance between two point on a sphere. 
 
 Below is an example plot:
