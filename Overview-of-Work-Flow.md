@@ -1,8 +1,8 @@
 This repo contains a set of scripts that can produce a series of image pairs and scatter plots as well as CSV files containing cloud distance and height information.
 
-This can be called a shell script `Findclouds.sh`:
+The whole pipeline can be run via a shell script `Findclouds.sh`:
 
-which call the following python functions in order:
+which calls the following python functions in order:
 
 1. `optical depth plotter.py` Takes in camera (int) and date (str: 'YYYY-MM-DD') arguments
    * takes a set data path structure for GOES data and photos.
