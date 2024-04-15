@@ -1,9 +1,9 @@
-# GOES data
+# GOES16 geostationary satellite optical depth
 
 * **use:** Determining cloud distance from camera
 * **Storage location:** /gws/nopw/j04/dcmex/data/GOES16pcrgd/Magda/ 
 * **Channel**: ABI-L2-CODC
-* **preprocessing:**  Re-gridded and parallax adjusted (by Dec Finney)
+* **preprocessing:**  Re-gridded and parallax adjusted (by Dec Finney) [https://github.com/DLFinney/GOES_cloud_parallax_shift](https://github.com/DLFinney/GOES_cloud_parallax_shift)
 
 
 # Orography data:
