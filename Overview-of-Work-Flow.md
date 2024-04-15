@@ -5,7 +5,7 @@ This can be called a shell script `Findclouds.sh`:
 which call the following python functions in order:
 
 1. `optical depth plotter.py` Takes in camera (int) and date (str: 'YYYY-MM-DD') arguments
-   * takes a set data path structure for GEOS data and photos.
+   * takes a set data path structure for GOES data and photos.
    * camera details currently set in script
    * known points set in script e.g. observatory
    * outputs pngs to images/FOV_on_optical_depth/<date>/camera/<camera>/<date>.png and csv of distances to cloud for each photo time  results/<date>/Cloud_distnaces_camera_<camera>.csv
