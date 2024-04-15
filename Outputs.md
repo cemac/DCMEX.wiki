@@ -32,7 +32,7 @@ Each script outputs figures and CSV files.
 * **CTP1:** top of box 1 pixel height (pixel) (required for image pairs) 
 * **CTP2:** top of box 2 pixel height (pixel) (required for image pairs) 
 * **CBP1:**  bottom of box 1 pixel height (pixel) (required for image pairs) 
-* **CTBP2:** bottom of box 2 pixel height  (pixel) (required for image pairs) 
+* **CBP2:** bottom of box 2 pixel height  (pixel) (required for image pairs) 
 * **W1:** width of box1 (pixels) (required for image pairs) 
 * **W2:** width of box2 (pixels) (required for image pairs)
 * **X1:** left side starting point box1 (pixels) (required for image pairs)
@@ -52,7 +52,7 @@ Temporary data store
 * **X1:** left side starting point box1 (pixels) (required for image pairs)
 * **X2:** left side starting point box2 (pixels) (required for image pairs)
 
-## Cloud_distnaces_camera_<x>.csv
+## Cloud_distances_camera_<x>.csv
 
 Temporary data store
 
