@@ -11,7 +11,7 @@ Object height on sensor =  (Sensor height (mm) × Object height (pixels))
 
 The height of an object in a photo is related to its object height on sensor, the distance to the object and the focal length. This assumes that the camera is parallel to the centre of the photo. However as our camera was pointed to the sky we must use some geometry to adjust for the pitch of the camera. 
 
-To the field of view angle can be calculated from the sensor height and focal length. From the recorded pitch we can use trigonometry to work out the adjustment to find x from the calculated height, pitch and field of view angle. 
+The field of view angle can be calculated from the sensor height and focal length. From the recorded pitch we can use trigonometry to work out the adjustment to find x from the calculated height, pitch and field of view angle. 
 
 
 ![](https://github.com/cemac/DCMEX/blob/main/manual/figures/pitch_correct.png?raw=true)
