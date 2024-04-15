@@ -1,4 +1,4 @@
-# GEOS data
+# GOES data
 
 * **use:** Determining cloud distance from camera
 * **Storage location:** /gws/nopw/j04/dcmex/data/GOES16pcrgd/Magda/ 
