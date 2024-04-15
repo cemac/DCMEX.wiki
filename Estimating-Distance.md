@@ -6,11 +6,11 @@ Distance to from camera to cloud estimate.
 
 * Yaw data recorded daily on camera set up (dubious quality data)
 
-* GEOS optical depth data (regridded and parallax effect taken into account
+* GOES optical depth data (regridded and parallax effect taken into account
 
 # Preprocessing 
 
-## GEOS data:
+## GOES data:
 
 The optical depth data was adjusted and regridded following the method of [Bielinski et al 2020](https://www.mdpi.com/2072-4292/12/3/365), this is outline in script [distance estimator parallax](https://github.com/cemac/DCMEX/blob/main/manual/distance_estimator_parallax.py). Code provided my Declan Finney. For this workflow we extract area and times of interest from channel ABI-L2-CODC in the preprocessed data.
 
