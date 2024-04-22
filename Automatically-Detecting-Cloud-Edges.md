@@ -8,13 +8,21 @@ Manually we can just measure the pixel height of using a program like Gimp or In
 
 ## Grey scale it
 
+Grey Scale with openCV
 ![](https://github.com/cemac/DCMEX/blob/main/figures/cloud_example_grey.png?raw=true)
 
-## Apply Mask using whiteness threshold, and apply guassian blur
+## Apply Mask using whiteness threshold, and apply Guassian blur
+
+* Mask out the bottom 360 pixels as in every photo has the horizon above 360 pixel. 
+* Mask out pixels below a whiteness threshold of 115
+* Blur out noise with Guassian blur
+
 
 ![](https://github.com/cemac/DCMEX/blob/main/figures/cloud_example_grey_masked_blurred.png?raw=true)
 
-## Use open CV edge dection
+## Use open CV edge detection
+
+* Use [openCV Canny edge detection](https://docs.opencv.org/3.4/da/d5c/tutorial_canny_detector.html).
 
 ![](https://github.com/cemac/DCMEX/blob/main/figures/cloud_edge.png?raw=true)
 
