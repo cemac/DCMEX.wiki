@@ -28,6 +28,8 @@ Grey Scale with openCV
 
 ## Box cloud  
 
+* Use OpenCV bounding box to box round the contours
+
 ![](https://github.com/cemac/DCMEX/blob/main/figures/cloud_box_example1.png?raw=true)
 
 <hr>
