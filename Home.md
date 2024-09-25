@@ -6,4 +6,4 @@ This Wiki Summaries the DCMEX automated cloud height estimation pipeline
 4. [Cloud height pixel estimation](https://github.com/cemac/DCMEX/wiki/Automatically-Detecting-Cloud-Edges)
 5. [Automation Pipeline](https://github.com/cemac/DCMEX/wiki/Overview-of-Work-Flow)
 6. [Outputs](https://github.com/cemac/DCMEX/wiki/Outputs)
-7. [How to Run/ adapt for different data](https://github.com/cemac/DCMEX/wiki/How-to)
+7. [Stand Alone Tools](https://github.com/cemac/DCMEX/wiki/Stand-Alone-Tools)
