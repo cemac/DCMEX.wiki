@@ -26,3 +26,26 @@ Example use:
 `/gws/nopw/j04/dcmex/users/hburns/DCMEX/StandAloneTools/height_calculator.py 2500 28 14.05`
 
 **NB this calculator uses an assumed height of camera of 1450m asl for the asl value ** 
+
+# Distance_Estimator.py
+
+To set up an environment for the first time:
+ 
+`conda env create -f /gws/nopw/j04/dcmex/users/hburns/DCMEX/DCMEX.yml` 
+`conda activate DCMEX`
+
+In the future, simply activate the already installed environment. 
+
+`conda activate DCMEX`
+
+This script works by providing a file name to the script located:
+
+`/gws/nopw/j04/dcmex/users/hburns/DCMEX/StandAloneTools/Distance_Estimator.py <filename>`
+
+    run the python script e.g. python /gws/nopw/j04/dcmex/users/hburns/DCMEX/StandAloneTools/Distance_Estimator.py /gws/nopw/j04/dcmex/data/stereocams/2022-07-31/primary_blue/amof-cam-1-2022-07-31-171057-capt0004.jpg`
+
+this uses absolute paths but will work with relative paths as well or
+ 
+* `export DCMEXpth=/gws/nopw/j04/dcmex/users/hburns/DCMEX/`
+* `export cldimgpth=/gws/nopw/j04/dcmex/data/stereocams/2022-07-31/primary_blue/amof-cam-1-2022-07-31-171057-capt0004.jpg`
+* `python $DCMEXpth/Distance_Estimator.py $cldimgpth`
