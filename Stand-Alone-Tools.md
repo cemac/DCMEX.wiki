@@ -42,10 +42,14 @@ This script works by providing a file name to the script located:
 
 `/gws/nopw/j04/dcmex/users/hburns/DCMEX/StandAloneTools/Distance_Estimator.py <filename>`
 
-    run the python script e.g. python /gws/nopw/j04/dcmex/users/hburns/DCMEX/StandAloneTools/Distance_Estimator.py /gws/nopw/j04/dcmex/data/stereocams/2022-07-31/primary_blue/amof-cam-1-2022-07-31-171057-capt0004.jpg`
+run the python script e.g. 
+
+`python /gws/nopw/j04/dcmex/users/hburns/DCMEX/StandAloneTools/Distance_Estimator.py /gws/nopw/j04/dcmex/data/stereocams/2022-07-31/primary_blue/amof-cam-1-2022-07-31-171057-capt0004.jpg`
 
 this uses absolute paths but will work with relative paths as well or
  
 * `export DCMEXpth=/gws/nopw/j04/dcmex/users/hburns/DCMEX/`
 * `export cldimgpth=/gws/nopw/j04/dcmex/data/stereocams/2022-07-31/primary_blue/amof-cam-1-2022-07-31-171057-capt0004.jpg`
 * `python $DCMEXpth/Distance_Estimator.py $cldimgpth`
+
+This will bring up a python plot with the photos nearest associated GOES image with distance rings plotted and an X showing the max optical depth found, if you wish to save the plot save via the python GUI 
